@@ -1,0 +1,370 @@
+2026-03-12 16:05:09,485 - conftest.py - INFO - ~~~RUNNING test_button_disabled_by_default[chromium]~~~
+2026-03-12 16:05:09,527 - button_page.py - INFO - Opening button page: https://www.qa-practice.com/elements/button/disabled
+2026-03-12 16:05:09,984 - button_page.py - INFO - Verify button state: Disabled
+2026-03-12 16:05:10,003 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.47s)
+
+2026-03-12 16:05:10,003 - conftest.py - INFO - ~~~RUNNING test_enabled_button_click[chromium]~~~
+2026-03-12 16:05:10,030 - button_page.py - INFO - Opening button page: https://www.qa-practice.com/elements/button/disabled
+2026-03-12 16:05:10,480 - button_page.py - INFO - Change state to Enabled
+2026-03-12 16:05:10,494 - button_page.py - INFO - Verify button state: Enabled
+2026-03-12 16:05:10,497 - button_page.py - INFO - Clicking submit button
+2026-03-12 16:05:10,613 - button_page.py - INFO - Verifying submit result
+2026-03-12 16:05:10,744 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.71s)
+
+2026-03-12 16:05:10,745 - conftest.py - INFO - ~~~RUNNING test_disabled_button_click[chromium]~~~
+2026-03-12 16:05:10,776 - button_page.py - INFO - Opening button page: https://www.qa-practice.com/elements/button/disabled
+2026-03-12 16:05:11,390 - button_page.py - INFO - Change state to Disabled
+2026-03-12 16:05:11,407 - button_page.py - INFO - Verify button state: Disabled
+2026-03-12 16:05:11,410 - button_page.py - INFO - Clicking submit button
+2026-03-12 16:05:11,417 - button_page.py - INFO - Verifying not submitted
+2026-03-12 16:05:11,422 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.64s)
+
+2026-03-12 16:05:11,422 - conftest.py - INFO - ~~~RUNNING test_several_state_changes[chromium]~~~
+2026-03-12 16:05:11,449 - button_page.py - INFO - Opening button page: https://www.qa-practice.com/elements/button/disabled
+2026-03-12 16:05:11,898 - button_page.py - INFO - Change state to Enabled
+2026-03-12 16:05:11,912 - button_page.py - INFO - Change state to Disabled
+2026-03-12 16:05:11,915 - button_page.py - INFO - Change state to Enabled
+2026-03-12 16:05:11,917 - button_page.py - INFO - Verify button state: Enabled
+2026-03-12 16:05:11,922 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.47s)
+
+2026-03-12 16:05:11,923 - conftest.py - INFO - ~~~RUNNING test_selector_header[chromium]~~~
+2026-03-12 16:05:11,948 - button_page.py - INFO - Opening button page: https://www.qa-practice.com/elements/button/disabled
+2026-03-12 16:05:12,368 - button_page.py - INFO - Verifying selector header
+2026-03-12 16:05:12,383 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.43s)
+
+2026-03-12 16:05:12,383 - conftest.py - INFO - ~~~RUNNING test_submit_all_checkboxes[chromium]~~~
+2026-03-12 16:05:12,411 - checkboxes_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/checkbox/mult_checkbox
+2026-03-12 16:05:12,900 - checkboxes_page.py - INFO - Submitting selection of: ['One', 'Two', 'Three']
+2026-03-12 16:05:13,113 - checkboxes_page.py - INFO - Verifying result of: ['One', 'Two', 'Three']
+2026-03-12 16:05:13,147 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.73s)
+
+2026-03-12 16:05:13,147 - conftest.py - INFO - ~~~RUNNING test_submit_random_checkboxes[chromium]~~~
+2026-03-12 16:05:13,174 - checkboxes_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/checkbox/mult_checkbox
+2026-03-12 16:05:13,600 - checkboxes_page.py - INFO - Submitting selection of: ['One', 'Two', 'Three']
+2026-03-12 16:05:13,817 - checkboxes_page.py - INFO - Verifying result of: ['One', 'Two', 'Three']
+2026-03-12 16:05:13,953 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.77s)
+
+2026-03-12 16:05:13,954 - conftest.py - INFO - ~~~RUNNING test_submit_no_values[chromium]~~~
+2026-03-12 16:05:13,986 - checkboxes_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/checkbox/mult_checkbox
+2026-03-12 16:05:14,395 - checkboxes_page.py - INFO - Submitting selection of: []
+2026-03-12 16:05:14,499 - checkboxes_page.py - INFO - Verifying result of: []
+2026-03-12 16:05:14,526 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.54s)
+
+2026-03-12 16:05:14,526 - conftest.py - INFO - ~~~RUNNING test_checkboxes_headers[chromium]~~~
+2026-03-12 16:05:14,553 - checkboxes_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/checkbox/mult_checkbox
+2026-03-12 16:05:14,968 - checkboxes_page.py - INFO - Verifying checkboxes header
+2026-03-12 16:05:14,983 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.43s)
+
+2026-03-12 16:05:14,983 - conftest.py - INFO - ~~~RUNNING test_checkboxes_deselect[chromium]~~~
+2026-03-12 16:05:15,009 - checkboxes_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/checkbox/mult_checkbox
+2026-03-12 16:05:15,433 - checkboxes_page.py - INFO - Verifying checkboxes deselect
+2026-03-12 16:05:15,655 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.64s)
+
+2026-03-12 16:05:15,656 - conftest.py - INFO - ~~~RUNNING test_form_submit[chromium]~~~
+2026-03-12 16:05:15,686 - form_page.py - INFO - Opening practice form: https://www.qa-practice.com/forms/practice-form
+2026-03-12 16:05:16,110 - form_page.py - INFO - Inputting firstname: Julie
+2026-03-12 16:05:16,123 - form_page.py - INFO - Inputting lastname: Davis
+2026-03-12 16:05:16,130 - form_page.py - INFO - Inputting email: welchnicole@example.net
+2026-03-12 16:05:16,134 - form_page.py - INFO - Selecting gender: Male
+2026-03-12 16:05:16,164 - form_page.py - INFO - Inputting mobile: 0295546358
+2026-03-12 16:05:16,166 - form_page.py - INFO - Selecting subjects: ['Sanskrit']
+2026-03-12 16:05:16,202 - form_page.py - INFO - Selecting hobbies: ['Sports', 'Reading', 'Music']
+2026-03-12 16:05:16,294 - form_page.py - INFO - Selecting picture: /Users/vlad/PycharmProjects/FinalProject/test_data/images/homer-simpson.webp
+2026-03-12 16:05:16,335 - form_page.py - INFO - Inputting address: 61995 Aguilar Prairie
+New Scottview, MN 14312
+2026-03-12 16:05:16,337 - form_page.py - INFO - Selecting state: Uttar Pradesh
+2026-03-12 16:05:16,395 - form_page.py - INFO - Selecting city: Lucknow
+2026-03-12 16:05:16,461 - form_page.py - INFO - Submitting form
+2026-03-12 16:05:16,619 - form_page.py - INFO - Verifying form submission
+2026-03-12 16:05:17,047 - conftest.py - INFO - ✅ TEST PASSED (Time: 1.36s)
+
+2026-03-12 16:05:17,048 - conftest.py - INFO - ~~~RUNNING test_firstname_required_validation[chromium]~~~
+2026-03-12 16:05:17,076 - form_page.py - INFO - Opening practice form: https://www.qa-practice.com/forms/practice-form
+2026-03-12 16:05:17,661 - form_page.py - INFO - Inputting firstname: 
+2026-03-12 16:05:17,677 - form_page.py - INFO - Inputting lastname: Ware
+2026-03-12 16:05:17,680 - form_page.py - INFO - Inputting email: kimberlymonroe@example.com
+2026-03-12 16:05:17,682 - form_page.py - INFO - Selecting gender: Female
+2026-03-12 16:05:17,714 - form_page.py - INFO - Inputting mobile: 0298872822
+2026-03-12 16:05:17,717 - form_page.py - INFO - Selecting subjects: ['Arts']
+2026-03-12 16:05:17,751 - form_page.py - INFO - Selecting hobbies: ['Sports', 'Reading']
+2026-03-12 16:05:17,811 - form_page.py - INFO - Selecting picture: /Users/vlad/PycharmProjects/FinalProject/test_data/images/aragorn.jpg
+2026-03-12 16:05:17,849 - form_page.py - INFO - Inputting address: 0693 Smith Meadow Suite 619
+New Amandamouth, IN 09400
+2026-03-12 16:05:17,852 - form_page.py - INFO - Selecting state: Rajasthan
+2026-03-12 16:05:17,911 - form_page.py - INFO - Selecting city: Jaiselmer
+2026-03-12 16:05:17,978 - form_page.py - INFO - Submitting form
+2026-03-12 16:05:18,019 - form_page.py - INFO - Checking form not submitted
+2026-03-12 16:05:18,026 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.95s)
+
+2026-03-12 16:05:18,027 - conftest.py - INFO - ~~~RUNNING test_lastname_required_validation[chromium]~~~
+2026-03-12 16:05:18,058 - form_page.py - INFO - Opening practice form: https://www.qa-practice.com/forms/practice-form
+2026-03-12 16:05:18,533 - form_page.py - INFO - Inputting firstname: Kenneth
+2026-03-12 16:05:18,544 - form_page.py - INFO - Inputting lastname: 
+2026-03-12 16:05:18,549 - form_page.py - INFO - Inputting email: jameshenderson@example.net
+2026-03-12 16:05:18,551 - form_page.py - INFO - Selecting gender: Male
+2026-03-12 16:05:18,579 - form_page.py - INFO - Inputting mobile: 0293207221
+2026-03-12 16:05:18,581 - form_page.py - INFO - Selecting subjects: ['English', 'Arts', 'Chemistry', 'Sanskrit']
+2026-03-12 16:05:18,711 - form_page.py - INFO - Selecting hobbies: ['Reading', 'Music']
+2026-03-12 16:05:18,778 - form_page.py - INFO - Selecting picture: /Users/vlad/PycharmProjects/FinalProject/test_data/images/rick-astley.jpg
+2026-03-12 16:05:18,817 - form_page.py - INFO - Inputting address: 33696 Ronald Islands
+North Jefferyfort, IN 84720
+2026-03-12 16:05:18,820 - form_page.py - INFO - Selecting state: Uttar Pradesh
+2026-03-12 16:05:18,878 - form_page.py - INFO - Selecting city: Agra
+2026-03-12 16:05:18,946 - form_page.py - INFO - Submitting form
+2026-03-12 16:05:18,983 - form_page.py - INFO - Checking form not submitted
+2026-03-12 16:05:18,991 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.93s)
+
+2026-03-12 16:05:18,992 - conftest.py - INFO - ~~~RUNNING test_email_format_validation[chromium]~~~
+2026-03-12 16:05:19,023 - form_page.py - INFO - Opening practice form: https://www.qa-practice.com/forms/practice-form
+2026-03-12 16:05:19,447 - form_page.py - INFO - Inputting firstname: Kerri
+2026-03-12 16:05:19,459 - form_page.py - INFO - Inputting lastname: Andrews
+2026-03-12 16:05:19,464 - form_page.py - INFO - Inputting email: sausage
+2026-03-12 16:05:19,466 - form_page.py - INFO - Selecting gender: Other
+2026-03-12 16:05:19,497 - form_page.py - INFO - Inputting mobile: 0290098193
+2026-03-12 16:05:19,499 - form_page.py - INFO - Selecting subjects: ['Sanskrit']
+2026-03-12 16:05:19,534 - form_page.py - INFO - Selecting hobbies: ['Reading']
+2026-03-12 16:05:19,561 - form_page.py - INFO - Selecting picture: /Users/vlad/PycharmProjects/FinalProject/test_data/images/rick-astley.jpg
+2026-03-12 16:05:19,599 - form_page.py - INFO - Inputting address: 939 Moody Fort
+Lake Kimberlyville, WY 53901
+2026-03-12 16:05:19,601 - form_page.py - INFO - Selecting state: Rajasthan
+2026-03-12 16:05:19,661 - form_page.py - INFO - Selecting city: Jaipur
+2026-03-12 16:05:19,728 - form_page.py - INFO - Submitting form
+2026-03-12 16:05:19,766 - form_page.py - INFO - Checking form not submitted
+2026-03-12 16:05:19,773 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.75s)
+
+2026-03-12 16:05:19,774 - conftest.py - INFO - ~~~RUNNING test_gender_required_validation[chromium]~~~
+2026-03-12 16:05:19,807 - form_page.py - INFO - Opening practice form: https://www.qa-practice.com/forms/practice-form
+2026-03-12 16:05:20,311 - form_page.py - INFO - Inputting firstname: Stephanie
+2026-03-12 16:05:20,323 - form_page.py - INFO - Inputting lastname: Fisher
+2026-03-12 16:05:20,327 - form_page.py - INFO - Inputting email: brichards@example.com
+2026-03-12 16:05:20,330 - form_page.py - INFO - Selecting gender: None
+2026-03-12 16:05:20,330 - form_page.py - INFO - Inputting mobile: 0293394459
+2026-03-12 16:05:20,332 - form_page.py - INFO - Selecting subjects: ['English', 'Chemistry', 'Sanskrit']
+2026-03-12 16:05:21,378 - form_page.py - INFO - Selecting hobbies: ['Sports', 'Reading', 'Music']
+2026-03-12 16:05:23,732 - form_page.py - INFO - Selecting picture: /Users/vlad/PycharmProjects/FinalProject/test_data/images/homer-simpson.webp
+2026-03-12 16:05:23,772 - form_page.py - INFO - Inputting address: 4987 Susan Rapid Apt. 303
+East Kaitlynshire, UT 76326
+2026-03-12 16:05:23,776 - form_page.py - INFO - Selecting state: Haryana
+2026-03-12 16:05:23,845 - form_page.py - INFO - Selecting city: Karnal
+2026-03-12 16:05:23,914 - form_page.py - INFO - Submitting form
+2026-03-12 16:05:23,951 - form_page.py - INFO - Checking form not submitted
+2026-03-12 16:05:23,959 - conftest.py - INFO - ✅ TEST PASSED (Time: 4.15s)
+
+2026-03-12 16:05:23,960 - conftest.py - INFO - ~~~RUNNING test_phone_number_len_validation[chromium]~~~
+2026-03-12 16:05:23,993 - form_page.py - INFO - Opening practice form: https://www.qa-practice.com/forms/practice-form
+2026-03-12 16:05:24,437 - form_page.py - INFO - Inputting firstname: Michele
+2026-03-12 16:05:24,449 - form_page.py - INFO - Inputting lastname: Gregory
+2026-03-12 16:05:24,453 - form_page.py - INFO - Inputting email: jlong@example.net
+2026-03-12 16:05:24,455 - form_page.py - INFO - Selecting gender: Other
+2026-03-12 16:05:24,480 - form_page.py - INFO - Inputting mobile: 123
+2026-03-12 16:05:24,482 - form_page.py - INFO - Selecting subjects: ['Arts']
+2026-03-12 16:05:24,518 - form_page.py - INFO - Selecting hobbies: ['Sports', 'Reading', 'Music']
+2026-03-12 16:05:24,611 - form_page.py - INFO - Selecting picture: /Users/vlad/PycharmProjects/FinalProject/test_data/images/rick-astley.jpg
+2026-03-12 16:05:24,650 - form_page.py - INFO - Inputting address: 0315 Kenneth Route
+Karenhaven, UT 06363
+2026-03-12 16:05:24,653 - form_page.py - INFO - Selecting state: Uttar Pradesh
+2026-03-12 16:05:24,711 - form_page.py - INFO - Selecting city: Agra
+2026-03-12 16:05:24,778 - form_page.py - INFO - Submitting form
+2026-03-12 16:05:25,021 - form_page.py - INFO - Checking form not submitted
+2026-03-12 16:05:25,064 - form_page.py - INFO - Checking phone number validation
+2026-03-12 16:05:25,069 - conftest.py - INFO - ✅ TEST PASSED (Time: 1.07s)
+
+2026-03-12 16:05:25,070 - conftest.py - INFO - ~~~RUNNING test_submit_correct[chromium]~~~
+2026-03-12 16:05:25,098 - iframe_popup_page.py - INFO - Opening iframe popup page: https://www.qa-practice.com/elements/popup/iframe_popup
+2026-03-12 16:05:25,659 - iframe_popup_page.py - INFO - Launching iframe popup
+2026-03-12 16:05:25,703 - iframe_popup_page.py - INFO - Copying iframe text: I am the text you want to copy
+2026-03-12 16:05:25,703 - iframe_popup_page.py - INFO - Clicking check button
+2026-03-12 16:05:26,355 - iframe_popup_page.py - INFO - Submitting text: I am the text you want to copy
+2026-03-12 16:05:26,498 - iframe_popup_page.py - INFO - Verifying controls are not displayed
+2026-03-12 16:05:26,513 - iframe_popup_page.py - INFO - Verifying Correct result
+2026-03-12 16:05:26,631 - conftest.py - INFO - ✅ TEST PASSED (Time: 1.53s)
+
+2026-03-12 16:05:26,632 - conftest.py - INFO - ~~~RUNNING test_submit_incorrect[chromium]~~~
+2026-03-12 16:05:26,660 - iframe_popup_page.py - INFO - Opening iframe popup page: https://www.qa-practice.com/elements/popup/iframe_popup
+2026-03-12 16:05:27,201 - iframe_popup_page.py - INFO - Launching iframe popup
+2026-03-12 16:05:27,248 - iframe_popup_page.py - INFO - Clicking check button
+2026-03-12 16:05:27,916 - iframe_popup_page.py - INFO - Submitting text: qG9*+xTyfF
+2026-03-12 16:05:28,087 - iframe_popup_page.py - INFO - Verifying controls are not displayed
+2026-03-12 16:05:28,096 - iframe_popup_page.py - INFO - Verifying Incorrect result
+2026-03-12 16:05:28,206 - conftest.py - INFO - ✅ TEST PASSED (Time: 1.54s)
+
+2026-03-12 16:05:28,207 - conftest.py - INFO - ~~~RUNNING test_close_popup_by_cross[chromium]~~~
+2026-03-12 16:05:28,239 - iframe_popup_page.py - INFO - Opening iframe popup page: https://www.qa-practice.com/elements/popup/iframe_popup
+2026-03-12 16:05:28,770 - iframe_popup_page.py - INFO - Launching iframe popup
+2026-03-12 16:05:28,814 - iframe_popup_page.py - INFO - Closing iframe popup with: Cross
+2026-03-12 16:05:29,719 - iframe_popup_page.py - INFO - Verifying iframe is not displayed
+2026-03-12 16:05:30,082 - iframe_popup_page.py - INFO - Verifying controls are not displayed
+2026-03-12 16:05:30,098 - conftest.py - INFO - ✅ TEST PASSED (Time: 1.85s)
+
+2026-03-12 16:05:30,099 - conftest.py - INFO - ~~~RUNNING test_close_popup_by_close[chromium]~~~
+2026-03-12 16:05:30,140 - iframe_popup_page.py - INFO - Opening iframe popup page: https://www.qa-practice.com/elements/popup/iframe_popup
+2026-03-12 16:05:30,639 - iframe_popup_page.py - INFO - Launching iframe popup
+2026-03-12 16:05:30,680 - iframe_popup_page.py - INFO - Closing iframe popup with: Close
+2026-03-12 16:05:31,584 - iframe_popup_page.py - INFO - Verifying iframe is not displayed
+2026-03-12 16:05:31,947 - iframe_popup_page.py - INFO - Verifying controls are not displayed
+2026-03-12 16:05:31,960 - conftest.py - INFO - ✅ TEST PASSED (Time: 1.81s)
+
+2026-03-12 16:05:31,961 - conftest.py - INFO - ~~~RUNNING test_close_popup_by_escape[chromium]~~~
+2026-03-12 16:05:31,995 - iframe_popup_page.py - INFO - Opening iframe popup page: https://www.qa-practice.com/elements/popup/iframe_popup
+2026-03-12 16:05:32,548 - iframe_popup_page.py - INFO - Launching iframe popup
+2026-03-12 16:05:32,580 - iframe_popup_page.py - INFO - Closing iframe popup with: Escape
+2026-03-12 16:05:32,583 - iframe_popup_page.py - INFO - Verifying iframe is not displayed
+2026-03-12 16:05:32,584 - iframe_popup_page.py - INFO - Verifying controls are not displayed
+2026-03-12 16:05:32,590 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.59s)
+
+2026-03-12 16:05:32,590 - conftest.py - INFO - ~~~RUNNING test_verify_iframe_title[chromium]~~~
+2026-03-12 16:05:32,616 - iframe_popup_page.py - INFO - Opening iframe popup page: https://www.qa-practice.com/elements/popup/iframe_popup
+2026-03-12 16:05:33,110 - iframe_popup_page.py - INFO - Launching iframe popup
+2026-03-12 16:05:33,147 - iframe_popup_page.py - INFO - Verifying iframe title
+2026-03-12 16:05:33,156 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.54s)
+
+2026-03-12 16:05:33,157 - conftest.py - INFO - ~~~RUNNING test_valid_password[chromium-vA0+wrCS]~~~
+2026-03-12 16:05:33,183 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:33,634 - password_page.py - INFO - Submitting password: vA0+wrCS
+2026-03-12 16:05:33,669 - password_page.py - INFO - Verifying password is submitted
+2026-03-12 16:05:38,799 - conftest.py - ERROR - password_page = <pages.password_page.PasswordFieldPage object at 0x113ad9a90>
+password = 'vA0+wrCS'
+
+    @pytest.mark.smoke
+    @pytest.mark.regression
+    @pytest.mark.parametrize('password', [
+        generate_password(8),
+        generate_password(1000)
+    ])
+    def test_valid_password(password_page, password) -> None:
+        password_page.open_password_field_page()
+        password_page.submit_password(password)
+>       password_page.verify_password_submitted(password)
+
+tests/test_password.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pages.password_page.PasswordFieldPage object at 0x113ad9a90>
+value = 'vA0+wrCS'
+
+    def verify_password_submitted(self, value: str) -> None:
+        self.logger.info(f'Verifying password is submitted')
+        expect(self.password_field_invalid).not_to_be_visible()
+        expect(self.password_validation_message).not_to_be_visible()
+>       expect(self.result_header).to_be_visible()
+E       AssertionError: Locator expected to be visible
+E       Actual value: None
+E       Error: element(s) not found 
+E       Call log:
+E         - Expect "to_be_visible" with timeout 5000ms
+E         - waiting for locator("#result")
+
+pages/password_page.py:37: AssertionError
+2026-03-12 16:05:38,799 - conftest.py - ERROR - ❌ TEST FAILED (Time: 5.59s)
+
+2026-03-12 16:05:38,800 - conftest.py - INFO - ~~~RUNNING test_password_is_required[chromium- ]~~~
+2026-03-12 16:05:38,833 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:39,237 - password_page.py - INFO - Submitting password:  
+2026-03-12 16:05:39,274 - password_page.py - INFO - Submitting empty password
+2026-03-12 16:05:39,473 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.64s)
+
+2026-03-12 16:05:39,474 - conftest.py - INFO - ~~~RUNNING test_password_min_length[chromium-iT9-]~~~
+2026-03-12 16:05:39,504 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:39,934 - password_page.py - INFO - Submitting password: iT9-
+2026-03-12 16:05:39,973 - password_page.py - INFO - Verifying password is not submitted
+2026-03-12 16:05:40,175 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.67s)
+
+2026-03-12 16:05:40,176 - conftest.py - INFO - ~~~RUNNING test_password_no_digits[chromium]~~~
+2026-03-12 16:05:40,206 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:40,639 - password_page.py - INFO - Submitting password: qN^zM_De
+2026-03-12 16:05:40,677 - password_page.py - INFO - Verifying password is not submitted
+2026-03-12 16:05:40,785 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.58s)
+
+2026-03-12 16:05:40,785 - conftest.py - INFO - ~~~RUNNING test_password_no_lowercase[chromium]~~~
+2026-03-12 16:05:40,810 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:41,256 - password_page.py - INFO - Submitting password: P9^^=^#G
+2026-03-12 16:05:41,295 - password_page.py - INFO - Verifying password is not submitted
+2026-03-12 16:05:41,529 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.71s)
+
+2026-03-12 16:05:41,529 - conftest.py - INFO - ~~~RUNNING test_password_no_uppercase[chromium]~~~
+2026-03-12 16:05:41,561 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:42,049 - password_page.py - INFO - Submitting password: p4*m095%
+2026-03-12 16:05:42,087 - password_page.py - INFO - Verifying password is not submitted
+2026-03-12 16:05:42,300 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.73s)
+
+2026-03-12 16:05:42,301 - conftest.py - INFO - ~~~RUNNING test_password_no_special_symbols[chromium]~~~
+2026-03-12 16:05:42,332 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:42,810 - password_page.py - INFO - Submitting password: sB00nSGG
+2026-03-12 16:05:42,846 - password_page.py - INFO - Verifying password is not submitted
+2026-03-12 16:05:43,058 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.72s)
+
+2026-03-12 16:05:43,059 - conftest.py - INFO - ~~~RUNNING test_password_one_of_each_type[chromium]~~~
+2026-03-12 16:05:43,091 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:43,543 - password_page.py - INFO - Submitting password: xN0#ыыыы
+2026-03-12 16:05:43,581 - password_page.py - INFO - Verifying password is submitted
+2026-03-12 16:05:43,801 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.71s)
+
+2026-03-12 16:05:43,801 - conftest.py - INFO - ~~~RUNNING test_password_field_label[chromium]~~~
+2026-03-12 16:05:43,832 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:44,268 - password_page.py - INFO - Verifying password field label
+2026-03-12 16:05:44,283 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.45s)
+
+2026-03-12 16:05:44,283 - conftest.py - INFO - ~~~RUNNING test_prompt_submit[chromium-iV8^]~~~
+2026-03-12 16:05:44,311 - prompt_box_page.py - INFO - Opening Prompt Box page: https://www.qa-practice.com/elements/alert/prompt
+2026-03-12 16:05:44,773 - prompt_box_page.py - INFO - Submitting prompt: iV8^
+2026-03-12 16:05:44,816 - prompt_box_page.py - INFO - Verifying result for the value: iV8^
+2026-03-12 16:05:44,822 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.51s)
+
+2026-03-12 16:05:44,822 - conftest.py - INFO - ~~~RUNNING test_cancelled_prompt[chromium]~~~
+2026-03-12 16:05:44,851 - prompt_box_page.py - INFO - Opening Prompt Box page: https://www.qa-practice.com/elements/alert/prompt
+2026-03-12 16:05:45,284 - prompt_box_page.py - INFO - Dismissing prompt box
+2026-03-12 16:05:45,332 - prompt_box_page.py - INFO - Verifying cancelled prompt message
+2026-03-12 16:05:45,339 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.48s)
+
+2026-03-12 16:05:45,339 - conftest.py - INFO - ~~~RUNNING test_empty_prompt_submit[chromium]~~~
+2026-03-12 16:05:45,366 - prompt_box_page.py - INFO - Opening Prompt Box page: https://www.qa-practice.com/elements/alert/prompt
+2026-03-12 16:05:45,815 - prompt_box_page.py - INFO - Submitting prompt: 
+2026-03-12 16:05:45,866 - prompt_box_page.py - INFO - Verifying empty prompt message
+2026-03-12 16:05:45,871 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.50s)
+
+2026-03-12 16:05:45,872 - conftest.py - INFO - ~~~RUNNING test_prompt_content[chromium]~~~
+2026-03-12 16:05:45,899 - prompt_box_page.py - INFO - Opening Prompt Box page: https://www.qa-practice.com/elements/alert/prompt
+2026-03-12 16:05:46,294 - prompt_box_page.py - INFO - Verifying prompt content
+2026-03-12 16:05:46,334 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.43s)
+
+2026-03-12 16:05:46,335 - conftest.py - INFO - ~~~RUNNING test_select_random_values[chromium]~~~
+2026-03-12 16:05:46,362 - select_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/select/single_select
+2026-03-12 16:05:46,822 - select_page.py - INFO - Submitting value: Python
+2026-03-12 16:05:46,934 - select_page.py - INFO - Verifying result for the value: Python
+2026-03-12 16:05:47,067 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.70s)
+
+2026-03-12 16:05:47,068 - conftest.py - INFO - ~~~RUNNING test_empty_selection[chromium]~~~
+2026-03-12 16:05:47,097 - select_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/select/single_select
+2026-03-12 16:05:47,562 - select_page.py - INFO - Submitting value: 
+2026-03-12 16:05:47,599 - select_page.py - INFO - Verifying result for the value: 
+2026-03-12 16:05:47,605 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.50s)
+
+2026-03-12 16:05:47,605 - conftest.py - INFO - ~~~RUNNING test_selector_headers[chromium]~~~
+2026-03-12 16:05:47,632 - select_page.py - INFO - Opening checkboxes page: https://www.qa-practice.com/elements/select/single_select
+2026-03-12 16:05:48,089 - select_page.py - INFO - Verifying selector header
+2026-03-12 16:05:48,103 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.47s)
+
+2026-03-12 16:05:48,103 - conftest.py - INFO - ~~~RUNNING test_valid_password[chromium-pH5&WLnuFqvLaf^Kzx3c2MaJr*T=CBM%Jo+xTxAto2wMyzDwP3h&%fYz4VaFEzTkZL8HbTZoZenshhH-+Mj*JcQo*X7_CxiJ3D$Mvd_nPKN@A9YtARbNwHjAK066lc!zc&x!S6eMQBDNF634G47sXgS4PIqHAGCy!MjTHe&rHcp_$9Hu3-heXoGEV3*9WcihZi0-28jis@HXO1geLsmzBLb0M73Rr$SpRPtXh$XDJaTPNkem1=+1p0claF6#^J^kokNkDt01g*j=OP=wcmIPEubaFyPoNVLSjiC6r9J0kj*gp0r+iO4u57DLVgSnE@+8wkklm5hFuhu76LpS9NQD#PM6$gfTkeHUUATK7uWT6KpvN$WYpiI*f=b6ZSeR1_b8Y8HCK0yZwEV*d%anpBgGLmb6J+b^qH5BlUyJeDBM9M1OByDdX1-ia&eZ2_C#pE%F&0a&c-AF3c4*%N^vd-=&$_IgFKPiIZE#x^TmaGUSh=KY*j22VepAyehrbDi6RmFUqC0Kk0Eq5GVY$hJrN&4cd^Fu$I5*J6_Fv9iJsWB4_cGurkJ#R%NS+Rgv54^r*iZXpheDq9_3SYFrXOF7pk9=5SY_+4VgZ&=1!ew_XER0s@WVS#0!hwgFQX8SwbJ6FjoYv+3YR@orQO!w@DrSk!Bz8F!1CkxqAGf9AsdgrqsZ0$oiPjOOjNy5DpI*R1O2MC%aBK_iwA0yiXKN%0HOwHv6o-=!JnxE6!&%91ISCSA6BG!lWXIr#kdkwVtq4Pg4qcw%qb#j5nsXE3wVLPf*#cQ&t3zcV%xOvL1Y+1Vl55cr1U0x5yKtwUbD1HLy_hjA541yhQNqM658rfLIf284xQB-I$Tui=u7XQpR&y5WwZ6hG0-z4r^JDAyLSNCOyxoqX#H13!vFRngb&msQB&lo=%dXsxMqpJU!ZWuXPug=VZCsZ%ief$ClFB#N6Zby^f_z-HWJr0n-hDimywjcWqF1-+XiNFerlLpDi#VDn^=Ce*Ov]~~~
+2026-03-12 16:05:48,131 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:48,560 - password_page.py - INFO - Submitting password: pH5&WLnuFqvLaf^Kzx3c2MaJr*T=CBM%Jo+xTxAto2wMyzDwP3h&%fYz4VaFEzTkZL8HbTZoZenshhH-+Mj*JcQo*X7_CxiJ3D$Mvd_nPKN@A9YtARbNwHjAK066lc!zc&x!S6eMQBDNF634G47sXgS4PIqHAGCy!MjTHe&rHcp_$9Hu3-heXoGEV3*9WcihZi0-28jis@HXO1geLsmzBLb0M73Rr$SpRPtXh$XDJaTPNkem1=+1p0claF6#^J^kokNkDt01g*j=OP=wcmIPEubaFyPoNVLSjiC6r9J0kj*gp0r+iO4u57DLVgSnE@+8wkklm5hFuhu76LpS9NQD#PM6$gfTkeHUUATK7uWT6KpvN$WYpiI*f=b6ZSeR1_b8Y8HCK0yZwEV*d%anpBgGLmb6J+b^qH5BlUyJeDBM9M1OByDdX1-ia&eZ2_C#pE%F&0a&c-AF3c4*%N^vd-=&$_IgFKPiIZE#x^TmaGUSh=KY*j22VepAyehrbDi6RmFUqC0Kk0Eq5GVY$hJrN&4cd^Fu$I5*J6_Fv9iJsWB4_cGurkJ#R%NS+Rgv54^r*iZXpheDq9_3SYFrXOF7pk9=5SY_+4VgZ&=1!ew_XER0s@WVS#0!hwgFQX8SwbJ6FjoYv+3YR@orQO!w@DrSk!Bz8F!1CkxqAGf9AsdgrqsZ0$oiPjOOjNy5DpI*R1O2MC%aBK_iwA0yiXKN%0HOwHv6o-=!JnxE6!&%91ISCSA6BG!lWXIr#kdkwVtq4Pg4qcw%qb#j5nsXE3wVLPf*#cQ&t3zcV%xOvL1Y+1Vl55cr1U0x5yKtwUbD1HLy_hjA541yhQNqM658rfLIf284xQB-I$Tui=u7XQpR&y5WwZ6hG0-z4r^JDAyLSNCOyxoqX#H13!vFRngb&msQB&lo=%dXsxMqpJU!ZWuXPug=VZCsZ%ief$ClFB#N6Zby^f_z-HWJr0n-hDimywjcWqF1-+XiNFerlLpDi#VDn^=Ce*Ov
+2026-03-12 16:05:48,598 - password_page.py - INFO - Verifying password is submitted
+2026-03-12 16:05:48,819 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.68s)
+
+2026-03-12 16:05:48,819 - conftest.py - INFO - ~~~RUNNING test_password_is_required[chromium-        ]~~~
+2026-03-12 16:05:48,849 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:49,298 - password_page.py - INFO - Submitting password:         
+2026-03-12 16:05:49,338 - password_page.py - INFO - Submitting empty password
+2026-03-12 16:05:49,539 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.69s)
+
+2026-03-12 16:05:49,539 - conftest.py - INFO - ~~~RUNNING test_password_min_length[chromium-oA9@^-G]~~~
+2026-03-12 16:05:49,571 - password_page.py - INFO - Opening password field page: https://www.qa-practice.com/elements/input/passwd
+2026-03-12 16:05:49,984 - password_page.py - INFO - Submitting password: oA9@^-G
+2026-03-12 16:05:50,019 - password_page.py - INFO - Verifying password is not submitted
+2026-03-12 16:05:50,220 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.65s)
+
+2026-03-12 16:05:50,221 - conftest.py - INFO - ~~~RUNNING test_prompt_submit[chromium-hG7%icdPu7tYHPwQf+3AFX1j9nCIqyT6JI!ucH^K9k*9Fp+h_SFb3OW3PkpkXlltp!SFFANkmIaNZmG0V79@XFOGo7XGF!n&gA5e]~~~
+2026-03-12 16:05:50,253 - prompt_box_page.py - INFO - Opening Prompt Box page: https://www.qa-practice.com/elements/alert/prompt
+2026-03-12 16:05:50,648 - prompt_box_page.py - INFO - Submitting prompt: hG7%icdPu7tYHPwQf+3AFX1j9nCIqyT6JI!ucH^K9k*9Fp+h_SFb3OW3PkpkXlltp!SFFANkmIaNZmG0V79@XFOGo7XGF!n&gA5e
+2026-03-12 16:05:50,698 - prompt_box_page.py - INFO - Verifying result for the value: hG7%icdPu7tYHPwQf+3AFX1j9nCIqyT6JI!ucH^K9k*9Fp+h_SFb3OW3PkpkXlltp!SFFANkmIaNZmG0V79@XFOGo7XGF!n&gA5e
+2026-03-12 16:05:50,703 - conftest.py - INFO - ✅ TEST PASSED (Time: 0.45s)
+
